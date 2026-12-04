@@ -31,4 +31,4 @@ I direct coding agents the way I would lead a team: a written plan, small review
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/adar-leibovitch-2b6240171)
+[LinkedIn](https://www.linkedin.com/in/adar-leibovitch-2b6240171) · [adarleibovitch@gmail.com](mailto:adarleibovitch@gmail.com)
