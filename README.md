@@ -2,9 +2,9 @@
 
 **AI engineer and AI lead.** I build production AI agents and the platforms that run them. Seattle, WA. Open to AI engineering, agent platform, production engineering/SRE and AI technical lead roles, in Seattle or remote.
 
-- **Production agents.** At Yahoo I designed and built an engineering-insights platform and its Claude assistant: a tool-using agent (about 40 tools) with retrieval over Postgres, where application code computes every figure so the model never invents one. After I demoed it at a CTO review, the company did not renew a commercial product costing about $800K a year.
+- **Production agents.** At Yahoo I designed and built an engineering-insights platform and its Claude assistant: a tool-using agent (about 40 tools) with retrieval over Postgres, where application code computes every figure the agent reports. After I demoed it at a CTO review, the company did not renew a commercial product costing about $800K a year.
 - **AI rollout at company scale.** Led the rollout and governance of Claude and Cursor: access for 350+ people in a quarter, API keys, SSO, cost control, MCP servers and shared skills.
-- **Infrastructure before AI.** Seven years on the Linux platforms and the configuration system behind about 200,000 production hosts: OS releases, staged rollouts, security fixes.
+- **Infrastructure before AI.** Built and ran the Linux platforms and the configuration system behind about 200,000 production hosts: more than 20 OS releases, 57 fleet-wide staged rollouts, security fixes, and a migration from Red Hat to AlmaLinux.
 - MS in Artificial Intelligence in progress (University of Colorado Boulder, 2027). BS in Computer Engineering, Georgia Tech. Unit 8200 veteran.
 
 ## What I build
@@ -16,7 +16,7 @@
 | [Sicha](https://github.com/119adarl/sicha-showcase) | Live Hebrew-learning product: 510 lessons, AI tutor and conversation practice, pronunciation scoring, subscriptions. Source is private; the showcase page describes the engineering. | React, Supabase (Postgres, Edge Functions), Claude / Gemini / GPT, Stripe, Capacitor |
 | [NYCPlanit](https://github.com/119adarl/nycplanit-showcase) | Live AI city guide for New York: search-grounded recommendations that pass a deterministic validation pipeline before anyone sees them. Source is private. | React, Vercel functions, Supabase, Gemini with search grounding, Playwright |
 | [MuseStream](https://github.com/119adarl/musestream) | Voice-first museum tour guide. Narration and Q&A are assembled from museum collection data with source and confidence labels, not written by a model at runtime; a claim verifier and quality gate block ungrounded tours. 3,382 tests. | Next.js, TypeScript, Postgres (Prisma), Redis, text-to-speech |
-| [Testimony](https://github.com/119adarl/testimony-ai-film) | Pipeline that turns survivor testimonies into short films, with consent and ethics tracked in the data model. | Python, FastAPI, Postgres, ffmpeg |
+| [Testimony](https://github.com/119adarl/testimony-ai-film) | Pipeline that turns survivor testimonies into short films, with consent and ethics tracked in the data model. | Python, FastAPI, ffmpeg |
 | [Complete AI Course](https://github.com/119adarl/ai-course-app) | Three-day AI skills course app with LLM tutor and career-coach agents. | React, Base44 |
 
 ## How I work
