@@ -2,9 +2,9 @@
 
 **AI engineer and AI lead.** I build production AI agents and the platforms that run them. Seattle, WA. Open to AI engineering, agent platform, production engineering/SRE and AI technical lead roles, in Seattle or remote.
 
-- **Production agents.** At Yahoo I designed and built an engineering-insights platform and its Claude assistant: a tool-using agent (about 40 tools) with retrieval over Postgres, where application code computes every figure the agent reports. After I demoed it at a CTO review, the company did not renew a commercial product costing about $800K a year.
+- **Production agents.** At Yahoo I designed and built an engineering-insights platform and its Claude assistant: a tool-using agent (about 40 tools) with retrieval over Postgres, where application code computes every figure the agent reports. After I demoed the prototype at a CTO review, the company did not renew a commercial product costing about $800K a year.
 - **AI rollout at company scale.** Led the rollout and governance of Claude and Cursor: access for 350+ people in a quarter, API keys, SSO, cost control, MCP servers and shared skills.
-- **Infrastructure before AI.** Built and ran the Linux platforms and the configuration system behind about 200,000 production hosts: more than 20 OS releases, 57 fleet-wide staged rollouts, security fixes, and a migration from Red Hat to AlmaLinux.
+- **Infrastructure before AI.** Ran the Linux platforms and the configuration system behind up to 200,000 production hosts: more than 20 OS releases, more than 50 fleet-wide staged rollouts, security fixes, and a migration from Red Hat to AlmaLinux.
 - MS in Artificial Intelligence in progress (University of Colorado Boulder, 2027). BS in Computer Engineering, Georgia Tech. Unit 8200 veteran.
 
 ## What I build
