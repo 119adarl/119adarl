@@ -13,9 +13,8 @@
 |---|---|---|
 | [Sicha](https://github.com/119adarl/sicha-showcase) | Live Hebrew-learning product: 510 lessons, AI tutor and conversation practice, pronunciation scoring, subscriptions. Source is private; the showcase page describes the engineering. | React, Supabase (Postgres, Edge Functions), Claude / Gemini / GPT, Stripe, Capacitor |
 | [NYCPlanit](https://github.com/119adarl/nycplanit-showcase) | Live AI city guide for New York: search-grounded recommendations that pass a deterministic validation pipeline before anyone sees them. Source is private. | React, Vercel functions, Supabase, Gemini with search grounding, Playwright |
-| [MuseStream](https://github.com/119adarl/musestream) | Voice-first AI museum tour guide: routes, narration, live Q&A, label scanning, group tours. | Next.js, TypeScript, Postgres, Redis, Stripe |
 | [Testimony](https://github.com/119adarl/testimony-ai-film) | Pipeline that turns survivor testimonies into short films, with consent and ethics tracked in the data model. | Python, FastAPI, Postgres, ffmpeg |
-| [Complete AI Course](https://github.com/119adarl/complete-ai-course-app) | Three-day AI skills course app with LLM tutor and career-coach agents. | React, Base44 |
+| [Complete AI Course](https://github.com/119adarl/ai-course-app) | Three-day AI skills course app with LLM tutor and career-coach agents. | React, Base44 |
 
 ## How I work
 
